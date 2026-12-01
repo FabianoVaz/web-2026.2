@@ -1,0 +1,12 @@
+[
+    {
+        "matricula": 10, 
+        "nome": "Antony Silva", 
+        "curso": "Ciência da Computação",
+        "foto": "https://suap.ifba.edu.br/media/alunos/150x200/187758.T1eF89i5F8rp.jpg"
+    },
+    {"foto": "https://suap.ifba.edu.br/media/alunos/150x200/187778.msJs3KngbOHO.jpg", "matricula": 20, "nome": "Cleomar Santos", "curso": "Ciência da Computação"},
+    {"foto": "https://suap.ifba.edu.br/media/alunos/150x200/187753.ihmodpI1EOTp.jpeg", "matricula": 30, "nome": "Lucas Souza", "curso": "Ciência da Computação"},
+    {"foto": "https://suap.ifba.edu.br/media/alunos/150x200/187752.MQDVPGRsYJw0.jpeg", "matricula": 40, "nome": "Ruan Souza", "curso": "Ciência da Computação"},
+    {"foto": "https://suap.ifba.edu.br/media/alunos/150x200/187757.v8Xn8eXzAlVg.jpg", "matricula": 40, "nome": "Victor Souza", "curso": "Ciência da Computação"}
+]
